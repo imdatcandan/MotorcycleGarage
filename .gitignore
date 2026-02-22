@@ -1,0 +1,43 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+.gradle/
+local.properties
+.DS_Store
+build/
+captures/
+.externalNativeBuild
+.cxx
+cmake-build-debug/
+cmake-build-release/
+.navigation/
+
+# AI Agent related
+global_memory.json
+planner_plan.json
+input_images/
+.agent/
+
+# Built variants
+*.apk
+*.aar
+*.bundle
+
+# Generated
+/app/build/
+/.kotlin/
+
+# Google Services
+google-services.json
+
+# Signing files
+*.jks
+*.keystore
+
+# Log files
+*.log
+
+# Temp files
+*.tmp
+*.bak

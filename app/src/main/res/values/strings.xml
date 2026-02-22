@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Motorcycle Garage</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Motorcycle Garage</string>
+    <string name="add_motorcycle_content_description">Add Motorcycle</string>
+    <string name="delete_motorcycle_content_description">Delete Motorcycle</string>
+    <string name="no_motorcycles_message">No motorcycles in your garage yet.</string>
+
+    <!-- Add Motorcycle Screen -->
+    <string name="add_motorcycle_title">Add Motorcycle</string>
+    <string name="label_manufacturer">Manufacturer</string>
+    <string name="label_model">Model</string>
+    <string name="label_power">Power (HP)</string>
+    <string name="label_type">Type</string>
+    <string name="label_year">Year of Construction</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_back">Back</string>
+    <string name="error_fill_all_fields">Please fill in all fields</string>
+    <string name="error_invalid_numbers">Power and Year must be valid numbers</string>
+
+    <!-- Motorcycle Types -->
+    <string name="type_cruiser">Cruiser</string>
+    <string name="type_adventure">Adventure</string>
+    <string name="type_sport">Sport</string>
+    <string name="type_cafe_racer">Cafe Racer</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_title">Motorcycle Details</string>
+    <string name="btn_delete">Delete</string>
+    <string name="error_loading_details">Error loading motorcycle details.</string>
+    <string name="label_age">Age: %1$d years</string>
+    <string name="section_more_from">More from %1$s</string>
+    <string name="label_type_detail">Type</string>
+    <string name="label_power_detail">Power</string>
+    <string name="label_year_detail">Year</string>
+    <string name="power_unit">%1$d HP</string>
+</resources>

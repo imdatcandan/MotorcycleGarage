@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Motorcycle Silhouette - Centered in 66x66 Safe Zone (21,21 to 87,87) -->
+    
+    <!-- Rear Wheel -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M73,68m-11,0a11,11 0 1,1 22,0a11,11 0 1,1 -22,0" />
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M73,68m-5,0a5,5 0 1,1 10,0a5,5 0 1,1 -10,0" />
+
+    <!-- Front Wheel -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M35,68m-11,0a11,11 0 1,1 22,0a11,11 0 1,1 -22,0" />
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M35,68m-5,0a5,5 0 1,1 10,0a5,5 0 1,1 -10,0" />
+
+    <!-- Main Body / Tank -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M35,68 L45,45 C45,45 50,40 60,40 L70,40 L73,68 L68,68 L65,46 L50,46 L40,68 Z" />
+    
+    <!-- Seat -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M55,46 L72,46 L74,52 L57,52 Z" />
+        
+    <!-- Handlebars -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M45,45 L40,35 L34,35 L34,38 L38,38 L43,48 Z" />
+
+</vector>
